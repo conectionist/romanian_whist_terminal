@@ -3,6 +3,8 @@
 A terminal UI for [Romanian Whist](https://en.wikipedia.org/wiki/Romanian_Whist), built on
 top of the [Romanian Whist engine](https://github.com/conectionist/romanian_whist_engine).
 
+The game's website, with its other versions, is [ewhist.ro](https://ewhist.ro).
+
 ![Bidding and playing a 5-card round against three bots](docs/readme/gameplay.gif)
 
 *Bidding 2 in a 5-card round and taking exactly two tricks.*
