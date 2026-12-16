@@ -3,6 +3,18 @@
 The version lives in `CMakeLists.txt` and is printed by `--version`, alongside the version of
 the engine this build is linked against.
 
+## 2.5.8
+
+**The Cyborg bids better.** The engine moves to 6.0.0, which changes three of the Cyborg's bids:
+
+- When it bids last in a one-card round and may choose, it looks at its card. It used to bid 0 even
+  with the ace of trumps.
+- When it bids in the middle of a one-card round, it takes the earlier bids into account.
+- When it opens a two-card round without a trump, it bids 0.
+
+A seeded game with a Cyborg in it may play out differently than in 2.5.7. The other bots play as
+before.
+
 ## 2.5.7
 
 ### Changed

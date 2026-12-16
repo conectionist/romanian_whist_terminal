@@ -46,7 +46,7 @@ The game's website, with its other versions, is [ewhist.ro](https://ewhist.ro).
 
 ## How it is built
 
-All game logic lives in the engine, which is pulled in as a git submodule — **engine 5.x**,
+All game logic lives in the engine, which is pulled in as a git submodule — **engine 6.x**,
 which owns the game loop. This client does not drive a game; it registers as an
 `IGameObserver`, calls `run()`, and draws what it is told. This repo contains only the
 terminal interface:
@@ -182,10 +182,10 @@ The engine is released with tags, so pin one rather than tracking the tip:
 ```bash
 cd libs/RomanianWhistEngine
 git fetch --tags
-git checkout v5.0.0
+git checkout v6.0.0
 cd ../..
 git add libs/RomanianWhistEngine
-git commit -m "Update engine to 5.0.0"
+git commit -m "Update engine to 6.0.0"
 ```
 
 `git pull origin master` also works. Check the engine's `CHANGELOG.md` before crossing a major
