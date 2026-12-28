@@ -9,8 +9,8 @@ the engine this build is linked against.
 strongest.** The engine moves to 7.0.0:
 
 - No preset plays a random card or bid any more. Each one weighs its choices over deals it
-  imagines, and plays the best one or settles for a lesser one that is still sound, as often as its
-  preset says. Alpha, which played by rule, now imagines deals too.
+  imagines, and plays the best one or settles for a lesser one, as often as its preset says. None
+  of them picks a choice it judges bad. Alpha, which played by rule, now imagines deals too.
 - Gamma and Delta no longer bid far too high.
 
 A seeded game with a Reckoner in it plays out differently than in 2.5.8, and so does the demo. The

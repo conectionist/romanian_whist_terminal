@@ -200,7 +200,8 @@ What changed in this client, and when, is in [CHANGELOG.md](CHANGELOG.md).
 ## Development notes
 
 `--demo` sets up a fixed four-bot game, which needs no input and is the quickest way to
-see a change. Combined with `--no-animate` a whole game finishes in about a second.
+see a change. Combined with `--no-animate` a whole game finishes in about a second in a release
+build, and in about six in a debug one such as `build/`.
 
 Add `--seed=<n>` and it prints the *same* transcript every run, which is what makes a
 rendering change reviewable as a diff:
@@ -213,9 +214,10 @@ rendering change reviewable as a diff:
 
 The seed reaches both halves of the randomness: it feeds the engine's deal through
 `GameSetup::shuffleSeed`, and, offset per bot so that none draws the numbers that dealt
-the cards, every bot that draws — each `RandomCardStrategy`, and each Reckoner's deal
-sampler. Seeding only one of the two would still wander. The rest, the Cyborg included,
-draw nothing: given the same deal, they play the same game.
+the cards, every bot that draws — each `RandomCardStrategy`, and each Reckoner, which
+draws the deals it imagines and which of its choices to play. Seeding only one of the two
+would still wander. The rest, the Cyborg included, draw nothing: given the same deal, they
+play the same game.
 
 ### Drawing
 
