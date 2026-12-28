@@ -3,6 +3,19 @@
 The version lives in `CMakeLists.txt` and is printed by `--version`, alongside the version of
 the engine this build is linked against.
 
+## 2.6.0
+
+**The Reckoner plays better, and its four presets now rank from Alpha, the weakest, to Delta, the
+strongest.** The engine moves to 7.0.0:
+
+- No preset plays a random card or bid any more. Each one weighs its choices over deals it
+  imagines, and plays the best one or settles for a lesser one that is still sound, as often as its
+  preset says. Alpha, which played by rule, now imagines deals too.
+- Gamma and Delta no longer bid far too high.
+
+A seeded game with a Reckoner in it plays out differently than in 2.5.8, and so does the demo. The
+other bots play as before.
+
 ## 2.5.8
 
 **The Cyborg bids better.** The engine moves to 6.0.0, which changes three of the Cyborg's bids:
